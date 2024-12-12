@@ -7,4 +7,4 @@ submit.sh --jobname pp2 --cmd "gen_PP.sh --pp_filename Pd.UPF"
 
 ./loop.sh --pp Pd.UPF
 
-[[figs/Screenshot_2024-12-12_17-00-12.png]]
+[[DFT-cvg/figs/Screenshot_2024-12-12_17-00-12.png]]
