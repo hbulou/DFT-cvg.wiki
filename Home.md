@@ -1,5 +1,7 @@
 Welcome to the DFT-cvg wiki!
 
+<img width="628" height="620" alt="image" src="https://github.com/user-attachments/assets/ae098b19-1451-4ee9-bac8-5e2fbed1909d" />
+
 
  cd workdir/HEAS/Pd/
 
